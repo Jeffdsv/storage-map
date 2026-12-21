@@ -22,3 +22,6 @@ A "walking skeleton": an empty app that goes all the way from code to Azure befo
 
 ## 7. Illustrated 2D view of the storage
 A front view of the storage with drawn shelves and boxes, which is easy to read in a small, crowded storage room. No 3D, because it would be much more work without making the app more useful. Photos are analyzed by AI to suggest a layout, but the app draws it from its own parts so everything can be tapped and moved.
+
+## 8. GitHub Actions for CI/CD
+The code is already on GitHub, so the pipeline runs there as well, with no server of my own to keep running. Every pull request is built and tested automatically, and the result shows on the pull request. I have also used Jenkins, but it needs its own server, which is unnecessary here.
